@@ -24,7 +24,6 @@ const experience = [
 
 const projects = [
   {
-    index: "01",
     category: "Graduation project · Team of 4",
     title: "AI-Integrated Recruitment Platform",
     period: "Feb 2024 — Sep 2024",
@@ -47,7 +46,6 @@ const projects = [
     ],
   },
   {
-    index: "02",
     category: "Personal project",
     title: "Inventory & Order Management System",
     period: "In progress",
@@ -69,7 +67,6 @@ const projects = [
     ],
   },
   {
-    index: "03",
     category: "University project · Team of 4",
     title: "University Map Application",
     period: "Mar 2023 — Jun 2023",
@@ -121,20 +118,6 @@ const skills = [
   },
 ];
 
-function ArrowIcon() {
-  return (
-    <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" focusable="false">
-      <path
-        d="M3 10h13m-5-5 5 5-5 5"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
-  );
-}
-
 function App() {
   return (
     <>
@@ -148,14 +131,14 @@ function App() {
             href="#top"
             aria-label="Khuu Vi Luong, back to top"
           >
-            VL<span>.</span>
+            Khuu Vi Luong
           </a>
           <nav aria-label="Main navigation">
             <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
             <a href="#skills">Skills</a>
             <a className="nav-contact" href="#contact">
-              Contact <ArrowIcon />
+              Contact
             </a>
           </nav>
         </div>
@@ -164,53 +147,51 @@ function App() {
       <main id="main">
         <section className="hero" id="top" aria-labelledby="hero-title">
           <div className="container hero-grid">
-            <div>
-              <p className="eyebrow">
-                <span className="eyebrow-line" /> FRONTEND-FOCUSED FULL-STACK
-                DEVELOPER
+            <div className="hero-main">
+              <p className="hero-role">
+                Frontend developer · React &amp; TypeScript
               </p>
-              <h1 id="hero-title">
-                Building web experiences that are{" "}
-                <em>clear, fast, and useful.</em>
-              </h1>
+              <h1 id="hero-title">Khuu Vi Luong</h1>
+              <p className="hero-statement">
+                I build clear interfaces for complicated work.
+              </p>
               <p className="hero-intro">
-                I’m Khuu Vi Luong, a developer with three years of professional
-                experience in React and TypeScript. I turn complex requirements
-                into maintainable interfaces and practical products.
+                I’m a frontend-focused full-stack developer with three years of
+                professional React and TypeScript experience. My work spans
+                client websites, business workflows, and full-stack projects.
               </p>
               <div className="hero-actions">
                 <a className="button button-primary" href="#projects">
-                  Explore my work <ArrowIcon />
+                  View projects
                 </a>
                 <a
                   className="button button-secondary"
                   href="/Khuu-Vi-Luong-CV.pdf"
                   download
                 >
-                  Download CV <span aria-hidden="true">↗</span>
+                  Download CV
                 </a>
               </div>
             </div>
-            <div className="hero-aside" aria-label="Professional focus">
-              <div className="hero-orbit" aria-hidden="true">
-                <span>VL</span>
-              </div>
-              <div className="focus-card">
-                <span className="focus-label">FOCUS</span>
-                <strong>
-                  Thoughtful frontend.
-                  <br />
-                  Reliable full stack.
-                </strong>
-                <span className="focus-meta">React · TypeScript · Java</span>
-              </div>
-            </div>
-          </div>
-          <div className="container hero-bottom">
-            <span>Based in Ho Chi Minh City, Vietnam</span>
-            <a href="#experience">
-              Scroll to explore <span aria-hidden="true">↓</span>
-            </a>
+            <aside className="hero-note" aria-label="At a glance">
+              <p>At a glance</p>
+              <dl>
+                <div>
+                  <dt>Recent role</dt>
+                  <dd>
+                    Frontend developer &amp; UI/UX designer at Play Travel
+                  </dd>
+                </div>
+                <div>
+                  <dt>Core tools</dt>
+                  <dd>React, TypeScript, Java</dd>
+                </div>
+                <div>
+                  <dt>Location</dt>
+                  <dd>Ho Chi Minh City, Vietnam</dd>
+                </div>
+              </dl>
+            </aside>
           </div>
         </section>
 
@@ -221,24 +202,15 @@ function App() {
         >
           <div className="container section-grid">
             <div className="section-intro">
-              <p className="section-kicker">01 / EXPERIENCE</p>
-              <h2 id="experience-title">
-                Where I’ve
-                <br />
-                <em>made an impact.</em>
-              </h2>
+              <h2 id="experience-title">Experience</h2>
               <p>
-                From client-facing product work to full-stack delivery, I build
-                interfaces that are usable and maintainable.
+                Client websites, reusable interfaces, and full-stack delivery.
               </p>
             </div>
             <div className="experience-list">
               {experience.map((job) => (
                 <article className="experience-item" key={job.company}>
-                  <div className="item-top">
-                    <span className="period">{job.period}</span>
-                    <span className="item-marker" aria-hidden="true" />
-                  </div>
+                  <span className="period">{job.period}</span>
                   <h3>{job.role}</h3>
                   <p className="item-subtitle">{job.company}</p>
                   <ul>
@@ -260,28 +232,21 @@ function App() {
           <div className="container">
             <div className="section-heading">
               <div>
-                <p className="section-kicker">02 / SELECTED WORK</p>
-                <h2 id="projects-title">
-                  Projects with <em>purpose.</em>
-                </h2>
+                <h2 id="projects-title">Selected projects</h2>
               </div>
               <p>
-                Selected work across product design, AI integration, business
-                systems, and mobile development.
+                Three projects across recruitment, business operations, and
+                campus navigation.
               </p>
             </div>
             <div className="project-list">
               {projects.map((project) => (
-                <article className="project-card" key={project.index}>
-                  <div className="project-number">
-                    {project.index}
-                    <span aria-hidden="true">/</span>
+                <article className="project-card" key={project.title}>
+                  <div className="project-meta">
+                    <span>{project.category}</span>
+                    <span>{project.period}</span>
                   </div>
                   <div className="project-body">
-                    <div className="project-meta">
-                      <span>{project.category}</span>
-                      <span>{project.period}</span>
-                    </div>
                     <h3>{project.title}</h3>
                     <p className="project-description">{project.description}</p>
                     <ul className="project-contributions">
@@ -313,15 +278,10 @@ function App() {
         >
           <div className="container section-grid">
             <div className="section-intro">
-              <p className="section-kicker">03 / CAPABILITIES</p>
-              <h2 id="skills-title">
-                Tools for
-                <br />
-                <em>getting it done.</em>
-              </h2>
+              <h2 id="skills-title">Skills</h2>
               <p>
-                I work across the frontend and backend, with a particular focus
-                on intuitive interfaces and clean application structure.
+                Frontend is my focus; backend experience helps me work across
+                the whole product.
               </p>
             </div>
             <div className="skill-groups">
@@ -346,12 +306,7 @@ function App() {
         >
           <div className="container section-grid">
             <div className="section-intro">
-              <p className="section-kicker">04 / FOUNDATION</p>
-              <h2 id="education-title">
-                Always
-                <br />
-                <em>learning.</em>
-              </h2>
+              <h2 id="education-title">Education</h2>
             </div>
             <div className="education-list">
               <article>
@@ -389,16 +344,13 @@ function App() {
           aria-labelledby="contact-title"
         >
           <div className="container contact-inner">
-            <p className="section-kicker">05 / GET IN TOUCH</p>
-            <h2 id="contact-title">
-              Let’s build something <em>useful.</em>
-            </h2>
+            <h2 id="contact-title">Get in touch</h2>
             <p>
               Interested in discussing a frontend or full-stack opportunity? I’d
               be glad to connect.
             </p>
             <a className="contact-email" href="mailto:viluong6457@gmail.com">
-              viluong6457@gmail.com <ArrowIcon />
+              viluong6457@gmail.com
             </a>
             <div className="contact-links">
               <a
@@ -406,13 +358,11 @@ function App() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                GitHub <span aria-hidden="true">↗</span>
+                GitHub
               </a>
-              <a href="tel:+84901213082">
-                +84 901 213 082 <span aria-hidden="true">↗</span>
-              </a>
+              <a href="tel:+84901213082">+84 901 213 082</a>
               <a href="/Khuu-Vi-Luong-CV.pdf" download>
-                Download CV <span aria-hidden="true">↗</span>
+                Download CV
               </a>
             </div>
           </div>

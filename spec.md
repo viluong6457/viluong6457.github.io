@@ -6,7 +6,7 @@ Create an English, single-page portfolio for recruiters evaluating Khuu Vi Luong
 
 ## Content and order
 
-1. **Hero:** name, frontend-focused full-stack positioning, short value statement, project anchor, CV download.
+1. **Hero:** full name as the main visual anchor, frontend-focused positioning, a direct statement about interface work, brief CV-backed summary, project anchor, CV download, and a compact factual sidebar.
 2. **Experience:** Play Travel Co., Ltd (`Mar 2024 — Jan 2027`) and DYD Technology JSC (`Aug 2023 — Oct 2023`), with concise CV-backed contributions.
 3. **Selected projects:** AI-Integrated Recruitment Platform, Inventory & Order Management System (`In progress`, no date), and University Map Application. Show role/context, summary, contributions, and technology tags. Show only the recruitment platform's CV-backed performance, SEO, and thesis results.
 4. **Skills:** frontend, backend/data, workflow/tools.
@@ -17,7 +17,8 @@ The original CV is published at `/Khuu-Vi-Luong-CV.pdf` by explicit owner choice
 
 ## Design and behavior
 
-- Visual direction: clean, professional, text-led; warm off-white canvas, deep green text, muted green accent, generous whitespace, restrained borders.
+- Visual direction: a personal CV translated to the web. Use a warm off-white canvas, deep green ink, restrained rules, and a large serif name. Let the actual career content carry the page; avoid abstract hero artwork, repetitive numbered labels, decorative cards, and stock imagery.
+- Use plain section headings and specific summaries. Keep project roles and dates visible, with contribution details in a clear reading order.
 - Desktop: clear two-column hierarchy where useful; mobile: single-column reading order with no horizontal overflow. No portrait or decorative stock imagery in the first release.
 - Navigation uses same-page anchors. Contact uses `mailto:` and `tel:`; GitHub opens in a new tab with a safe `rel` value. CV uses a download link.
 - Use semantic headings and landmarks, descriptive link names, visible focus states, a skip link, and reduced-motion support.
