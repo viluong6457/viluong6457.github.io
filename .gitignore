@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.local
+.DS_Store
+Cover Letter - KHUU VI LUONG.pdf
+Fullstack-Java_KHUU VI LUONG.pdf
