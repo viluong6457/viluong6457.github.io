@@ -17,7 +17,8 @@ The original CV is published at `/Khuu-Vi-Luong-CV.pdf` by explicit owner choice
 
 ## Design and behavior
 
-- Visual direction: a personal CV translated to the web. Use a warm off-white canvas, deep green ink, restrained rules, and a large serif name. Let the actual career content carry the page; avoid abstract hero artwork, repetitive numbered labels, decorative cards, and stock imagery.
+- Visual direction: deep navy and white, inspired by the owner's frosted-glass reference. Use one prominent translucent hero panel, softly layered blue light, and a floating glass detail. Keep long career sections on white or pale-blue surfaces for comfortable reading; use glass project panels on navy for visual continuity. The large name remains the main content anchor.
+- Motion is slow and limited to decorative hero layers; hover feedback is brief and keyboard focus remains visible. Disable animation for reduced-motion preferences.
 - Use plain section headings and specific summaries. Keep project roles and dates visible, with contribution details in a clear reading order.
 - Desktop: clear two-column hierarchy where useful; mobile: single-column reading order with no horizontal overflow. No portrait or decorative stock imagery in the first release.
 - Navigation uses same-page anchors. Contact uses `mailto:` and `tel:`; GitHub opens in a new tab with a safe `rel` value. CV uses a download link.

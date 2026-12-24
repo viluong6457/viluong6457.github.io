@@ -146,6 +146,11 @@ function App() {
 
       <main id="main">
         <section className="hero" id="top" aria-labelledby="hero-title">
+          <div className="hero-atmosphere" aria-hidden="true">
+            <span className="hero-light hero-light-one" />
+            <span className="hero-light hero-light-two" />
+            <span className="hero-prism" />
+          </div>
           <div className="container hero-grid">
             <div className="hero-main">
               <p className="hero-role">
